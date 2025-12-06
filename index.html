@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOCHRAKASLI-CV</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <div class="cv-container">
+
+    <header class="header">
+        <div class="photo">
+            <img src="PROFILE.jpg" alt="Photo">
+        </div>
+        <div class="header-text">
+            <h1>KASLI BOCHRA</h1>
+            <h2> Étudiante en Informatique Appliquée</h2>
+            <p>
+                Étudiante en 2ème année d'informatique appliquée à l'Université Cadi Ayyad, Je suis passionnée par le développement web et la création de sites modernes et fonctionnels. Je cherche à développer mes compétences techniques à travers des projets réels et des collaboration professionnelles.
+            </p>
+        </div>
+    </header>
+
+    <div class="content">
+
+        <aside class="left-column">
+
+            <section class="block">
+                <h3>CONTACT</h3>
+                <p>📞 +212 771594364</p>
+                <p>📧 kasslibouchra.com</p>
+                <p>📍 Mhamid,Marrakech-Maroc</p>
+            </section>
+
+            <section class="block">
+                <h3>LANGUES</h3>
+                <ul>
+                    <li>Amazigh : Langue maternelle</li>
+                    <li>Arabe : C1</li>
+                    <li>Français : B2</li>
+                    <li>Anglais : B1</li>
+                    <li>Deutsh : A1</li>
+                   
+                </ul>
+            </section>
+
+            <section class="block">
+                <h3>QUALITÉS</h3>
+                <ul>
+                    <li>Curieuse</li>
+                    <li>Créative</li>
+                    <li>Patiente</li>
+                    <li>Responsable</li>
+                    <li>Esprit d'initiative</li>
+                </ul>
+            </section>
+
+        </aside>
+
+        <main class="right-column">
+
+            <section class="block">
+                <h3>COMPÉTENCES</h3>
+
+               <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Programmation dans le langage c</li>
+                    <li>Algorithmique</li>
+                    <li>Programmation orienté objet(base)</li>
+                    <li>Commandes Linux(débutante) </li>
+                    <li>Outils bureautiques(Word, Excel, PowerPoint) </li>
+                </ul>
+            </section>
+
+            <section class="block">
+                <h3>FORMATIONS</h3>
+
+                <h4>Baccalauréat Scientifique|Option sciences physiques</h4>
+                <p class="subtitle">LYCÉE QUALIFIANT ABDELKRIM ELKHATTABI | 2023/2024</p>
+
+                <h4>INFORMATIQUE APPLIQUÉE – 2ÈME ANNÉE</h4>
+                <p class="subtitle">FACULTÉ DES SCIENCES SEMLALIA | 2024/2025</p>
+            </section>
+
+        </main>
+    </div>
+</div>
+<script>
+   const skills =document.querySelectorAll(".right-column li");
+   skills.forEach(skills=>{
+    skills.onclick=()=>{
+        skills.classList.toggle("highlight");
+    };
+   });
+</script>
+
+</body>
+</html>
